@@ -1,0 +1,64 @@
+body{
+  animation: ambient-drift 6s ease-in-out infinite alternate;
+  background: linear-gradient(135deg, #07111f 0%, #0a1628 52%, #10152a 100%);
+  color: #df6090;
+  font-size: 16px;
+
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  width: 550px;
+  margin: 50px auto;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+    background: transparent;
+  box-shadow: 25px 50px 100px rgb(52, 53, 53);
+  border-top-left-radius: 30px;
+  border-bottom-right-radius: 1000px;
+}
+.container {
+  width: 450px;
+  height: 400px;
+  padding: 40px 15px 0px 20px;
+}
+.form-group {
+  display: flex;
+  text-align: center;
+  padding: 6px 1px;
+  margin-bottom: 15px;
+}
+label {
+  font-weight: bold;
+  font-size: 16px;
+  text-align: left;
+  font-family: "Arial", sans-serif;
+  align-items: center;
+  width: 30%;
+}
+input[type="text"],
+input[type="password"],
+input[type="number"] {
+  width: 70%;
+  padding: 6px;
+  margin-left: 30px;
+  box-sizing: border-box;
+  align-items: center;
+}
+.cl_s2,
+.cl_s3,
+.cl_s4,
+.cl_s5,
+.cl_s6 {
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px;
+  text-align: center;
+  margin: 20px auto;
+}

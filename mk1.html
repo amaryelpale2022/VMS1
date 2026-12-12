@@ -1,46 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Application Form</title>
-  <style>
-  body {
-    text-align: center;
-    background-color: rgb(154, 191, 203);
-    margin:10vw;
-    border: 0cap;
-    border-radius: 1111px;
-  }
-  ::placeholder{ text-align: center;
-    background-color: rgb(255, 255, 255);
-
-  }
-  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
-  <form action="">
-    <h2>Complete the Form below</h2><br>
-    <label for="name">Name:</label>
-      <input type="text" id="name" placeholder="Enter Your Name"><br>
-      <label for="class">Class:</label>
-      <input type="text" name="class" id="class" placeholder="Choose Class"><br>
-      <label for="hobby">Hobby:</label><br>
-      <label><input type="checkbox" name="hobbies" value="reading"> Reading</label>
-      <label><input type="checkbox" name="hobbies" value="music"> Music</label>
-      <label><input type="checkbox" name="hobbies" value="sports"> Sports</label><br>
-      <label for="phone">Phone Number:</label>
-      <input type="number" id="phone" placeholder="add phone number"><br>
-      <label for="password">Password:</label>
-      <input type="password" name="password" id="password" placeholder="enter your password"><br>
-      <br>
-      <button>Sign In</button><br>
-     <a href="">Forgot Password(cli!ck here)</a>
-     
+  <form action="" class="form">
+    <h2>Complete the Form below</h2>
+    <div class="container">
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter Your Name" />
+      </div>
 
+      <div class="form-group cl_s2">
+        <label for="class">Class:</label>
+        <input type="text" name="class" id="class" placeholder="Choose Class" />
+      </div>
 
+      <div class="form-group cl_s3">
+        <label for="hobby">Hobby:</label>
+        <input type="checkbox" name="hobbies" value="reading"> Reading</input>
+        <input type="checkbox" name="hobbies" value="music"> Music</input>
+      </div>
+
+      <div class="form-group cl_s4">
+        <label for="phone">Phone Number:</label>
+        <input type="number" id="phone" placeholder="add phone number" />
+      </div>
+      <div class="form-group cl_s5">
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" placeholder="enter your password" />
+      </div>
+      <div class="form-group cl_s6">
+        <button>Sign In</button>
+      </div>
+    </div>
 
   </form>
-  
 </body>
+<script src="main.js"></script>
+
 </html>
