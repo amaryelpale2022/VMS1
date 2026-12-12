@@ -3,7 +3,7 @@ body{
   background: linear-gradient(135deg, #07111f 0%, #0a1628 52%, #10152a 100%);
   color: #df6090;
   font-size: 16px;
-
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 form {
