@@ -1,12 +1,14 @@
 body{
   animation: ambient-drift 6s ease-in-out infinite alternate;
-  background: linear-gradient(135deg, #07111f 0%, #0a1628 52%, #10152a 100%);
+  background: linear-gradient(135deg, #07111f 0%, #38012d 52%, #3a0830 100%);
   color: #df6090;
   font-size: 16px;
-font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  
 }
 
 form {
+  
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -16,7 +18,7 @@ form {
   margin: 50px auto;
   border: 1px solid #ccc;
   border-radius: 10px;
-    background: transparent;
+  background: transparent;
   box-shadow: 25px 50px 100px rgb(52, 53, 53);
   border-top-left-radius: 30px;
   border-bottom-right-radius: 1000px;
@@ -48,6 +50,13 @@ input[type="number"] {
   margin-left: 30px;
   box-sizing: border-box;
   align-items: center;
+  color: #12e8e8;
+  background-color: #2d4432;
+  border-bottom-right-radius: 20px;
+  border-top-left-radius: 20px;
+  text-align: center;
+  text-decoration-color: #af0549;
+  text-shadow: #ff40bf;
 }
 .cl_s2,
 .cl_s3,
@@ -61,4 +70,10 @@ button {
   padding: 10px;
   text-align: center;
   margin: 20px auto;
+  cursor: pointer;
+  background: #e314b6;
+  color: #94afa5;
+  border: 1px solid #af0549;
+  border-radius: 5px;
+  text-decoration: solid;
 }
