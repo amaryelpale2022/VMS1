@@ -1,0 +1,21 @@
+body{
+    border: 2px solid #8a4040;
+    width: 100%;
+    height: 700px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    font-family: Arial, sans-serif;
+    border-radius: 100px;  
+}
+.container{
+    color: #4973ee70;
+    justify-content: bottom;
+    padding: 20px;
+    border: 2px solid #cc6c6c;
+    border-radius: 110px;
+    border-bottom: 20px solid #bce5d8;
+    margin-top: 20px;
+    
+}   
